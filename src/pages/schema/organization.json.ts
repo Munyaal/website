@@ -12,7 +12,7 @@ export const GET: APIRoute = () => {
         "logo": "https://munyaal.com.mx/logo.svg",
         "description": "Desarrollo de software a la medida en Playa del Carmen, Península de Yucatán. Expertos en soluciones digitales para negocios.",
         "telephone": "+529841309862",
-        "email": "developers@munyaal.app",
+        "email": "contacto@munyaal.app",
         "foundingDate": "2018",
         "address": {
           "@type": "PostalAddress",
